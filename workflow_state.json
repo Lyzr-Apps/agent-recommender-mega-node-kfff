@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "recommendation_agent": {
+      "agent_id": "699c2a575a7ff8fc89ed8dcb",
+      "name": "Product Recommendation Agent",
+      "has_knowledge_base": true,
+      "rag_id": "699c2a42e9e49857cb77e1d2",
+      "rag_name": "productcatalogknowledgebasepc8w"
+    }
+  },
+  "knowledge_bases": {
+    "product_catalog_kb": {
+      "rag_id": "699c2a42e9e49857cb77e1d2",
+      "rag_name": "productcatalogknowledgebasepc8w",
+      "name": "Product Catalog Knowledge Base",
+      "description": "Knowledge base containing product/service catalog information for the recommendation agent to search and provide personalized recommendations."
+    }
+  },
+  "schedules": {}
+}
